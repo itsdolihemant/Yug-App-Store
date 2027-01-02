@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://itsdolihemant.github.io/Yug-App-Store/sitemap.xml
